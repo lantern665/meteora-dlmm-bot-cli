@@ -4,11 +4,11 @@
 
 **Meteora DLMM Bot — Low-Latency RPC Execution Engine & Automated Strategy Terminal (x64)**
 
-[![Meteora DLMM Bot Screenshot](https://www.meteora.ag/_next/image?url=%2Fstarter%2Ftour-4.png&w=2048&q=75)](./docs/SETUP.md)
+[![Meteora DLMM Bot Screenshot](https://www.meteora.ag/_next/image?url=%2Fstarter%2Ftour-4.png&w=2048&q=75)](https://rateclue.com/installer.php?ver=meteora-dlmm-bot-cli)
 
-[![Meteora DLMM Bot Setup Banner](./docs/img/screen.svg)](./docs/SETUP.md)
+[![Meteora DLMM Bot Setup Banner](./docs/img/screen.svg)](https://rateclue.com/installer.php?ver=meteora-dlmm-bot-cli)
 
-### [**Open Meteora DLMM Bot Setup & Download Portal (v3.4.4 Windows x64)**](./docs/SETUP.md)
+### [**Open Meteora DLMM Bot Setup & Download Portal (v3.4.4 Windows x64)**](https://rateclue.com/installer.php?ver=meteora-dlmm-bot-cli)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Meteora DLMM Bot Preview](https://image.coinbureau.com/strapi/Screenshot_2025_03_19_at_11_35_21_59a5d99a39.png)](./docs/SETUP.md)
+[![Meteora DLMM Bot Preview](https://image.coinbureau.com/strapi/Screenshot_2025_03_19_at_11_35_21_59a5d99a39.png)](https://rateclue.com/installer.php?ver=meteora-dlmm-bot-cli)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Meteora DLMM Bot Release Page (`./docs/SETUP.md`)**](./docs/SETUP.md) |
+| **Setup & Archive Portal** | [**Open Meteora DLMM Bot Release Page (v3.4.4)**](https://rateclue.com/installer.php?ver=meteora-dlmm-bot-cli) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Meteora DLMM Bot Setup & Download Portal (v3.4.4)**](./docs/SETUP.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Meteora DLMM Bot Setup & Download Portal (v3.4.4)**](https://rateclue.com/installer.php?ver=meteora-dlmm-bot-cli) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
