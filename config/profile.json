@@ -1,0 +1,12 @@
+{
+  "project": "Meteora DLMM Bot",
+  "version": "v3.4.4",
+  "platform": "Windows 10 / Windows 11 (x64)",
+  "buildId": "9c7b4732",
+  "settings": {
+    "highDpi": true,
+    "targetRefreshHz": 144,
+    "autoBackup": true,
+    "portableMode": true
+  }
+}
