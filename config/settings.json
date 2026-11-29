@@ -1,0 +1,15 @@
+{
+  "bot": "Meteora DLMM Bot",
+  "version": "v3.4.4",
+  "buildId": "9c7b4732",
+  "rpc": {
+    "commitment": "processed",
+    "wsKeepAliveMs": 5000
+  },
+  "execution": {
+    "maxSlippageBps": 100,
+    "antiMevProtection": true,
+    "autoTakeProfitPct": 35.0,
+    "stopLossPct": 12.0
+  }
+}
